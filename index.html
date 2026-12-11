@@ -4,7 +4,7 @@
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>Matthias Fahsold — Lixity, Montage AI, Fluxibri</title>
-<meta name="description" content="Local-first software by Matthias Fahsold: Lixity analyzes manuscripts, Montage AI edits video with AI, and Fluxibri runs private AI infrastructure."/>
+<meta name="description" content="Local-first software by Matthias Fahsold: Lixity analyzes manuscripts, Montage AI edits video with AI, and Fluxibri routes local AI inference according to available solar power."/>
 <link rel="canonical" href="https://mfahsold.github.io/"/>
 <link rel="alternate" type="text/plain" href="https://mfahsold.github.io/lixity/llms.txt" title="Lixity automation summary"/>
 <link rel="sitemap" type="application/xml" href="https://mfahsold.github.io/sitemap.xml"/>
@@ -68,12 +68,14 @@
   </section>
 
   <section>
-    <h2>Fluxibri — sovereign inference and application stack</h2>
-    <p>Fluxibri keeps private AI work on your own hardware: one workstation or a small K3s
-    fleet, with the trusted developer-agent loop separated from end-user applications.
-    Operations stay reproducible, version-pinned and rollback-aware, so local models and
-    services can be updated and undone without guesswork.</p>
-    <p class="note">Private project, in development — no public site yet.</p>
+    <h2><a href="https://mfahsold.github.io/fluxibri_core/">Fluxibri — solar-aware local AI inference</a></h2>
+    <p>Fluxibri runs local models on your own hardware. Its Powergate admits inference
+    according to available energy and routes requests to workers on devices such as
+    Macs, Raspberry Pis and Jetsons. The reference setup supports text, vision and voice.</p>
+    <p class="links">
+      <a href="https://mfahsold.github.io/fluxibri_core/">Project and architecture</a> ·
+      <a href="https://github.com/mfahsold/fluxibri_core">Source repository</a>
+    </p>
   </section>
 
   <footer>
